@@ -1,3 +1,5 @@
-Diskussionen rund um Features
+#Diskussionen rund um Features
 
-oder weiter zu den [[Feature Requests]].
+Oder weiter zu den [[Feature Requests]].
+
+Bitte alles, was Ihr haben wollt hier eintragen. Schön geordnet :-)
